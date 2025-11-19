@@ -1,0 +1,2 @@
+# Image-brightening-with-approximate-CLA-with-applications
+ Designed and implemented on DE10-Lite FPGA board using Verilog HDL and MATLAB for image processing  applications  • Developed a power-efficient and error-tolerant carry lookahead adder (CLA) optimized for low-accuracy computation  environments  • Implemented approximate computing techniques in lower-order bits while maintaining accuracy in MSBs
